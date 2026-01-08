@@ -41,7 +41,7 @@ def run_haptic_vest_interaction_slash():
         else:
             intensity = 0
 
-        canRun = hapticVestInteraction.runSensation("100,0.1,{:.2f},0,0,0,Impact".format(intensity), muscle_target)
+        canRun = hapticVestInteraction.runSensation("100,1,{:.0f},0,0,0,Impact".format(intensity), muscle_target)
 
         # Break the loop if the duration has passed
         if elapsed_time > duration:
@@ -72,7 +72,7 @@ def run_haptic_vest_interaction_hands():
 
         # Run the haptic sensation with updated intensity
         canRun = hapticVestInteraction.runSensation(
-            "100,0.1,{:.2f},0,0,0,Impact".format(intensity), random_muscle
+            "100,1,{:.0f},0,0,0,Impact".format(intensity), random_muscle
         )
 
         # Break the loop if the duration has passed

@@ -110,69 +110,45 @@ public class OwocraftConfigScreen {
 
     public static void recursiveOptionAdd(PythonScriptInformation scriptInformation, OptionGroup.Builder groupBuilder) {
         groupBuilder.name(Component.literal(scriptInformation.eventName))
-                .option(Option.<Integer>createBuilder()
-                        .name(Component.literal("Priority"))
+                .option(Option.<String>createBuilder()
+                        .name(Component.literal("Run a Different Event Instead"))
                         .binding(
                                 OwocraftConfig.HANDLER.instance().pythonConfigInformation.values().stream()
                                         .filter(info -> info.eventName.equals(scriptInformation.eventName))
-                                        .findFirst().get().priority,
+                                        .findFirst().get().runEvent,
 
                                 () -> OwocraftConfig.HANDLER.instance().pythonConfigInformation.values().stream()
                                         .filter(info -> info.eventName.equals(scriptInformation.eventName))
-                                        .findFirst().get().priority, // getter
+                                        .findFirst().get().runEvent, // getter
 
                                 val -> {
                                     OwocraftConfig.HANDLER.instance().pythonConfigInformation.values().stream()
                                             .filter(info -> info.eventName.equals(scriptInformation.eventName))
-                                            .findFirst().get().priority
+                                            .findFirst().get().runEvent
                                             = val;
                                 } // setter
-
                         )
-                        .controller(opt -> IntegerFieldControllerBuilder.create(opt)
-                                .range(0, 1000)
-                                .formatValue(value -> Component.literal(String.valueOf(value)))
-                        )
+                        .controller(StringControllerBuilder::create)
                         .build())
                 .option(Option.<Boolean>createBuilder()
-                        .name(Component.literal("Run Generic Event Instead"))
+                        .name(Component.literal("Should Finish Event"))
                         .binding(
                                 OwocraftConfig.HANDLER.instance().pythonConfigInformation.values().stream()
                                         .filter(info -> info.eventName.equals(scriptInformation.eventName))
-                                        .findFirst().get().runGenericEventInstead,
+                                        .findFirst().get().shouldFinish,
 
                                 () -> OwocraftConfig.HANDLER.instance().pythonConfigInformation.values().stream()
                                         .filter(info -> info.eventName.equals(scriptInformation.eventName))
-                                        .findFirst().get().runGenericEventInstead, // getter
+                                        .findFirst().get().shouldFinish, // getter
 
                                 val -> {
                                     OwocraftConfig.HANDLER.instance().pythonConfigInformation.values().stream()
                                             .filter(info -> info.eventName.equals(scriptInformation.eventName))
-                                            .findFirst().get().runGenericEventInstead
+                                            .findFirst().get().shouldFinish
                                             = val;
                                 } // setter
                         )
-                        .controller(booleanOption -> BooleanControllerBuilder.create(booleanOption).trueFalseFormatter())
-                        .build())
-                .option(Option.<Boolean>createBuilder()
-                        .name(Component.literal("Should finish event"))
-                        .binding(
-                                OwocraftConfig.HANDLER.instance().pythonConfigInformation.values().stream()
-                                        .filter(info -> info.eventName.equals(scriptInformation.eventName))
-                                        .findFirst().get().shouldFinishEventFirst,
-
-                                () -> OwocraftConfig.HANDLER.instance().pythonConfigInformation.values().stream()
-                                        .filter(info -> info.eventName.equals(scriptInformation.eventName))
-                                        .findFirst().get().shouldFinishEventFirst, // getter
-
-                                val -> {
-                                    OwocraftConfig.HANDLER.instance().pythonConfigInformation.values().stream()
-                                            .filter(info -> info.eventName.equals(scriptInformation.eventName))
-                                            .findFirst().get().shouldFinishEventFirst
-                                            = val;
-                                } // setter
-                        )
-                        .controller(booleanOption -> BooleanControllerBuilder.create(booleanOption).trueFalseFormatter())
+                        .controller(BooleanControllerBuilder::create)
                         .build());
     }
 

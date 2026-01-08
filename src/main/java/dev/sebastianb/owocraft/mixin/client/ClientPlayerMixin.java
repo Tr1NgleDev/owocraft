@@ -44,9 +44,6 @@ public abstract class ClientPlayerMixin extends AbstractClientPlayer {
     @Inject(method = "tick", at = @At("HEAD"), cancellable = true)
     private void onTick(CallbackInfo ci) {
 
-        // FIXME: figure out why events that always fire cause other events to flicker
-
-
         List<Guardian> guardiansWithinRange = this.level().getEntitiesOfClass(Guardian.class, new AABB(
                 this.getX() - 10.0D, this.getY() - 10.0D, this.getZ() - 10.0D,
                 this.getX() + 10.0D, this.getY() + 10.0D, this.getZ() + 10.0D));
@@ -64,7 +61,7 @@ public abstract class ClientPlayerMixin extends AbstractClientPlayer {
 
         if (this.isUsingItem()) {
             if (this.useItem.getItem() instanceof PotionItem) {
-                boolean shouldRun = OwocraftClient.getPythonRunnerManager().runPythonScript(
+                OwocraftClient.getPythonRunnerManager().runPythonScript(
                         "minecraft", "event-drinking",
                         new PairedVariableArgument("playerAge", tickCount)
                 );
@@ -73,7 +70,7 @@ public abstract class ClientPlayerMixin extends AbstractClientPlayer {
 
         if (this.isInRain()) {
 
-            boolean shouldRun = OwocraftClient.getPythonRunnerManager().runPythonScript(
+            OwocraftClient.getPythonRunnerManager().runPythonScript(
                     "minecraft", "environment-raining",
                     new PairedVariableArgument("playerAge", tickCount)
             );
@@ -85,11 +82,11 @@ public abstract class ClientPlayerMixin extends AbstractClientPlayer {
                     new PairedVariableArgument("playerAge", tickCount)
             );
         }
-        if (getDeltaMovement().distanceTo(Vec3.ZERO) > 0.8) {
+        if (getDeltaMovement().lengthSqr() > 0.8 * 0.8) {
             OwocraftClient.getPythonRunnerManager().runPythonScript(
                     "minecraft", "event-speed",
                     new PairedVariableArgument("playerAge", tickCount),
-                    new PairedVariableArgument("playerSpeed", getDeltaMovement().distanceTo(Vec3.ZERO))
+                    new PairedVariableArgument("playerSpeed", getDeltaMovement().length())
             );
         }
         String playerDimension = this.level().dimension().identifier().toString();

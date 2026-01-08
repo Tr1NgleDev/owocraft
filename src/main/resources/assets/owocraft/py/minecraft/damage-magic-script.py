@@ -43,13 +43,13 @@ while canRun:
     elapsed_time = time.time() - start_time
     if elapsed_time > 0.6:
         intensity = max(0, 30 - (elapsed_time - 0.6 / duration - 0.6) * 30)
-        canRun = hapticVestInteraction.runSensation("100,0.1,{:.2f},0,0,0,Impact".format(intensity), muscle_target_three)
+        canRun = hapticVestInteraction.runSensation("100,1,{:.0f},0,0,0,Impact".format(intensity), muscle_target_three)
     if elapsed_time > 0.3:
         intensity = max(0, 30 - (elapsed_time - 0.3 / duration - 0.3) * 30)
-        canRun = hapticVestInteraction.runSensation("100,0.1,{:.2f},0,0,0,Impact".format(intensity), muscle_target_two)
+        canRun = hapticVestInteraction.runSensation("100,1,{:.0f},0,0,0,Impact".format(intensity), muscle_target_two)
     elif elapsed_time > 0:
         intensity = max(0, 30 - (elapsed_time / duration - 0.6) * 30)
-        canRun = hapticVestInteraction.runSensation("100,0.1,{:.2f},0,0,0,Impact".format(intensity), muscle_target_one)
+        canRun = hapticVestInteraction.runSensation("100,1,{:.0f},0,0,0,Impact".format(intensity), muscle_target_one)
 
 
     # Break the loop if the duration has passed

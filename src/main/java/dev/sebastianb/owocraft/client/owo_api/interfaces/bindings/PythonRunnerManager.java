@@ -13,12 +13,12 @@ public interface PythonRunnerManager {
 
     void reloadWithScript(HashMap<String, PythonScriptInformation> pythonScriptInformationHashMap);
 
-    boolean initPythonScriptPath(String modID, String scriptPath, String eventName, int priority);
+    boolean initPythonScriptPath(String modID, String scriptPath, String eventName);
 
     void stopAllPythonScripts();
 
     void stopPythonScript(String eventName);
 
-    boolean runPythonScript(String modID, String eventName, PairedVariableArgument... args);
+    void runPythonScript(String modID, String eventName, PairedVariableArgument... args);
 
 }

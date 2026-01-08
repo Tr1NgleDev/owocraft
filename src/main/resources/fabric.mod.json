@@ -4,7 +4,7 @@
   "version": "${version}",
   "name": "owocraft",
   "description": "",
-  "authors": [],
+  "authors": [ "SebaSphere", "Tr1NgleDev" ],
   "contact": {},
   "license": "All-Rights-Reserved",
   "icon": "assets/owocraft/icon.png",

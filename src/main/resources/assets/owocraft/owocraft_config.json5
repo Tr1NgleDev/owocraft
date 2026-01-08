@@ -1,304 +1,244 @@
 {
 	pythonConfigInformation: {
 		"minecraft:event-speed": {
-			priority: 30,
-			should_finish_event_first: false,
-			run_generic_event_instead: false
+			run_event: "",
+			should_finish: true
 		},
 		"minecraft:fireworks": {
-			priority: 102,
-			should_finish_event_first: false,
-			run_generic_event_instead: true
+			run_event: "generic_event",
+			should_finish: false
 		},
 		"minecraft:thorns": {
-			priority: 50,
-			should_finish_event_first: false,
-			run_generic_event_instead: true
+			run_event: "generic_event",
+			should_finish: false
 		},
 		"minecraft:event-drinking": {
-			priority: 40,
-			should_finish_event_first: false,
-			run_generic_event_instead: false
+			run_event: "",
+			should_finish: true
 		},
 		"minecraft:lightning_bolt": {
-			priority: 120,
-			should_finish_event_first: false,
-			run_generic_event_instead: true
+			run_event: "generic_event",
+			should_finish: false
 		},
 		"minecraft:mob_attack": {
-			priority: 50,
-			should_finish_event_first: false,
-			run_generic_event_instead: false
+			run_event: "",
+			should_finish: false
 		},
 		"minecraft:indirect_magic": {
-			priority: 100,
-			should_finish_event_first: false,
-			run_generic_event_instead: false
+			run_event: "",
+			should_finish: false
 		},
 		"minecraft:outside_border": {
-			priority: 100,
-			should_finish_event_first: false,
-			run_generic_event_instead: true
+			run_event: "generic_event",
+			should_finish: false
 		},
 		"minecraft:environment-played_sound": {
-			priority: 30,
-			should_finish_event_first: false,
-			run_generic_event_instead: false
+			run_event: "",
+			should_finish: true
 		},
 		"minecraft:arrow": {
-			priority: 120,
-			should_finish_event_first: false,
-			run_generic_event_instead: false
+			run_event: "",
+			should_finish: false
 		},
 		"minecraft:explosion": {
-			priority: 130,
-			should_finish_event_first: true,
-			run_generic_event_instead: false
+			run_event: "",
+			should_finish: false
 		},
 		"minecraft:dry_out": {
-			priority: 100,
-			should_finish_event_first: false,
-			run_generic_event_instead: true
+			run_event: "generic_event",
+			should_finish: false
 		},
 		"minecraft:wither": {
-			priority: 100,
-			should_finish_event_first: false,
-			run_generic_event_instead: false
+			run_event: "",
+			should_finish: false
 		},
 		"minecraft:ender_pearl_thrown": {
-			priority: 150,
-			should_finish_event_first: true,
-			run_generic_event_instead: false
+			run_event: "",
+			should_finish: false
 		},
 		"minecraft:trident": {
-			priority: 100,
-			should_finish_event_first: false,
-			run_generic_event_instead: true
+			run_event: "generic_event",
+			should_finish: false
 		},
 		"minecraft:unattributed_fireball": {
-			priority: 130,
-			should_finish_event_first: true,
-			run_generic_event_instead: true
+			run_event: "generic_event",
+			should_finish: false
 		},
 		"minecraft:falling_anvil": {
-			priority: 140,
-			should_finish_event_first: true,
-			run_generic_event_instead: false
+			run_event: "",
+			should_finish: false
 		},
 		"minecraft:fireball": {
-			priority: 130,
-			should_finish_event_first: true,
-			run_generic_event_instead: true
+			run_event: "generic_event",
+			should_finish: false
 		},
 		"minecraft:mace_smash": {
-			priority: 140,
-			should_finish_event_first: true,
-			run_generic_event_instead: false
+			run_event: "",
+			should_finish: false
 		},
 		"minecraft:spear": {
-			priority: 140,
-			should_finish_event_first: true,
-			run_generic_event_instead: false
+			run_event: "",
+			should_finish: false
 		},
 		"minecraft:magic": {
-			priority: 100,
-			should_finish_event_first: false,
-			run_generic_event_instead: false
+			run_event: "",
+			should_finish: false
 		},
 		"minecraft:event-gained_experience": {
-			priority: 30,
-			should_finish_event_first: false,
-			run_generic_event_instead: false
+			run_event: "",
+			should_finish: true
 		},
 		"minecraft:environment-raining": {
-			priority: 20,
-			should_finish_event_first: true,
-			run_generic_event_instead: false
+			run_event: "",
+			should_finish: true
 		},
 		"minecraft:sting": {
-			priority: 80,
-			should_finish_event_first: false,
-			run_generic_event_instead: true
+			run_event: "generic_event",
+			should_finish: false
 		},
 		"minecraft:drown": {
-			priority: 20,
-			should_finish_event_first: false,
-			run_generic_event_instead: false
+			run_event: "",
+			should_finish: false
 		},
 		"minecraft:generic_kill": {
-			priority: 150,
-			should_finish_event_first: true,
-			run_generic_event_instead: true
+			run_event: "generic_event",
+			should_finish: false
 		},
 		"minecraft:event-guardian_target": {
-			priority: 50,
-			should_finish_event_first: false,
-			run_generic_event_instead: false
+			run_event: "",
+			should_finish: true
 		},
 		"minecraft:event-in_portal": {
-			priority: 25,
-			should_finish_event_first: false,
-			run_generic_event_instead: false
+			run_event: "",
+			should_finish: true
 		},
 		"minecraft:player_explosion": {
-			priority: 140,
-			should_finish_event_first: true,
-			run_generic_event_instead: true
+			run_event: "generic_event",
+			should_finish: false
 		},
 		"minecraft:mob_projectile": {
-			priority: 100,
-			should_finish_event_first: false,
-			run_generic_event_instead: true
+			run_event: "generic_event",
+			should_finish: false
 		},
 		"minecraft:mob_attack_no_aggro": {
-			priority: 100,
-			should_finish_event_first: false,
-			run_generic_event_instead: true
+			run_event: "generic_event",
+			should_finish: false
 		},
 		"minecraft:environment-underwater": {
-			priority: 20,
-			should_finish_event_first: false,
-			run_generic_event_instead: false
+			run_event: "",
+			should_finish: true
 		},
 		"minecraft:sonic_boom": {
-			priority: 140,
-			should_finish_event_first: true,
-			run_generic_event_instead: false
+			run_event: "",
+			should_finish: false
 		},
 		"minecraft:on_fire": {
-			priority: 80,
-			should_finish_event_first: false,
-			run_generic_event_instead: false
+			run_event: "",
+			should_finish: false
 		},
 		"minecraft:starve": {
-			priority: 60,
-			should_finish_event_first: false,
-			run_generic_event_instead: true
+			run_event: "generic_event",
+			should_finish: false
 		},
 		"minecraft:fall": {
-			priority: 140,
-			should_finish_event_first: false,
-			run_generic_event_instead: false
+			run_event: "",
+			should_finish: false
 		},
 		"minecraft:sweet_berry_bush": {
-			priority: 100,
-			should_finish_event_first: false,
-			run_generic_event_instead: true
+			run_event: "generic_event",
+			should_finish: false
 		},
 		"minecraft:player_attack": {
-			priority: 140,
-			should_finish_event_first: false,
-			run_generic_event_instead: false
+			run_event: "",
+			should_finish: false
 		},
 		"minecraft:wind_charge": {
-			priority: 150,
-			should_finish_event_first: false,
-			run_generic_event_instead: true
+			run_event: "generic_event",
+			should_finish: false
 		},
 		"minecraft:bad_respawn_point": {
-			priority: 50,
-			should_finish_event_first: false,
-			run_generic_event_instead: true
+			run_event: "generic_event",
+			should_finish: false
 		},
 		"minecraft:environment-in_dimension": {
-			priority: 20,
-			should_finish_event_first: false,
-			run_generic_event_instead: false
+			run_event: "",
+			should_finish: true
 		},
 		"minecraft:dragon_breath": {
-			priority: 140,
-			should_finish_event_first: true,
-			run_generic_event_instead: true
+			run_event: "generic_event",
+			should_finish: false
 		},
 		"minecraft:hot_floor": {
-			priority: 100,
-			should_finish_event_first: false,
-			run_generic_event_instead: true
+			run_event: "generic_event",
+			should_finish: false
 		},
 		"minecraft:in_wall": {
-			priority: 140,
-			should_finish_event_first: true,
-			run_generic_event_instead: false
+			run_event: "",
+			should_finish: false
 		},
 		"minecraft:generic": {
-			priority: 150,
-			should_finish_event_first: false,
-			run_generic_event_instead: true
+			run_event: "generic_event",
+			should_finish: true
 		},
 		"minecraft:wither_skull": {
-			priority: 130,
-			should_finish_event_first: false,
-			run_generic_event_instead: true
+			run_event: "generic_event",
+			should_finish: false
 		},
 		"minecraft:campfire": {
-			priority: 120,
-			should_finish_event_first: false,
-			run_generic_event_instead: true
+			run_event: "generic_event",
+			should_finish: false
 		},
 		"minecraft:cramming": {
-			priority: 140,
-			should_finish_event_first: true,
-			run_generic_event_instead: true
+			run_event: "generic_event",
+			should_finish: false
 		},
 		"minecraft:stalagmite": {
-			priority: 140,
-			should_finish_event_first: false,
-			run_generic_event_instead: true
+			run_event: "generic_event",
+			should_finish: false
 		},
 		"minecraft:lava": {
-			priority: 140,
-			should_finish_event_first: false,
-			run_generic_event_instead: false
+			run_event: "",
+			should_finish: false
 		},
 		"minecraft:freeze": {
-			priority: 100,
-			should_finish_event_first: false,
-			run_generic_event_instead: true
+			run_event: "generic_event",
+			should_finish: false
 		},
 		"minecraft:in_fire": {
-			priority: 130,
-			should_finish_event_first: false,
-			run_generic_event_instead: false
+			run_event: "",
+			should_finish: false
 		},
 		"minecraft:spit": {
-			priority: 80,
-			should_finish_event_first: false,
-			run_generic_event_instead: true
+			run_event: "generic_event",
+			should_finish: false
 		},
 		"minecraft:cactus": {
-			priority: 80,
-			should_finish_event_first: false,
-			run_generic_event_instead: false
+			run_event: "",
+			should_finish: false
 		},
 		"minecraft:falling_block": {
-			priority: 1000,
-			should_finish_event_first: true,
-			run_generic_event_instead: true
+			run_event: "generic_event",
+			should_finish: false
 		},
 		"minecraft:thrown": {
-			priority: 100,
-			should_finish_event_first: false,
-			run_generic_event_instead: true
+			run_event: "generic_event",
+			should_finish: false
 		},
 		"minecraft:out_of_world": {
-			priority: 150,
-			should_finish_event_first: true,
-			run_generic_event_instead: true
+			run_event: "generic_event",
+			should_finish: false
 		},
 		"minecraft:generic_event": {
-			priority: 1,
-			should_finish_event_first: true,
-			run_generic_event_instead: false
+			run_event: "",
+			should_finish: true
 		},
 		"minecraft:falling_stalactite": {
-			priority: 140,
-			should_finish_event_first: false,
-			run_generic_event_instead: true
+			run_event: "generic_event",
+			should_finish: false
 		},
 		"minecraft:fly_into_wall": {
-			priority: 140,
-			should_finish_event_first: true,
-			run_generic_event_instead: true
+			run_event: "generic_event",
+			should_finish: false
 		}
 	},
 	ipAddresses: [

@@ -24,23 +24,23 @@ def run_haptic_vest_interaction_skulk_click():
         if elapsed_time <= 0.5:
             # First impact on lower back
             muscle_target = "Lumbar_R,Lumbar_L"
-            hapticVestInteraction.runSensation("100,0.1,{:.2f},0,0,0,Impact".format(intensity), muscle_target)
+            hapticVestInteraction.runSensation("100,1,{:.0f},0,0,0,Impact".format(intensity), muscle_target)
         elif 0.5 < elapsed_time <= 1:
             intensity = max(0, 30 - ((elapsed_time) / 0.5) * 30)
 
             # Second impact on lower back
             muscle_target = "Lumbar_R,Lumbar_L"
-            hapticVestInteraction.runSensation("100,0.1,{:.2f},0,0,0,Impact".format(intensity), muscle_target)
+            hapticVestInteraction.runSensation("100,1,{:.0f},0,0,0,Impact".format(intensity), muscle_target)
         elif 1 < elapsed_time <= 1.5:
             intensity = max(0, 30 - ((elapsed_time - 0.5) / 1) * 30)
             # First impact on upper back
             muscle_target = "Dorsal_R,Dorsal_L"
-            hapticVestInteraction.runSensation("100,0.1,{:.2f},0,0,0,Impact".format(intensity), muscle_target)
+            hapticVestInteraction.runSensation("100,1,{:.0f},0,0,0,Impact".format(intensity), muscle_target)
         elif 1.5 < elapsed_time <= 2:
             intensity = max(0, 30 - ((elapsed_time - 1) / 1.5) * 30)
             # Second impact on upper back
             muscle_target = "Dorsal_R,Dorsal_L"
-            hapticVestInteraction.runSensation("100,0.1,{:.2f},0,0,0,Impact".format(intensity), muscle_target)
+            hapticVestInteraction.runSensation("100,1,{:.0f},0,0,0,Impact".format(intensity), muscle_target)
 
         time.sleep(0.1)  # run 10 times a second
 

@@ -25,7 +25,7 @@ while canRun:
 
     # Run the haptic sensation with updated intensity
     canRun = hapticVestInteraction.runSensation(
-        "100,0.1,{:.2f},0,0,0,Impact".format(intensity), random_muscle
+        "100,1,{:.0f},0,0,0,Impact".format(intensity), random_muscle
     )
 
     # Break the loop if the duration has passed

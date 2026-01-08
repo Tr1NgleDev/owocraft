@@ -23,9 +23,9 @@ while canRun:
     elapsed_time = time.time() - start_time
 
     # Linearly scale intensity based on elapsed time
-    intensity = max(0, 100 - (elapsed_time / duration) * 100)
+    intensity = max(0, 90 - (elapsed_time / duration) * 90)
     # Run the haptic sensation with updated intensity
-    canRun = hapticVestInteraction.runSensation("100,0.1,{:.2f},0,0,0,Impact".format(intensity), muscle_target)
+    canRun = hapticVestInteraction.runSensation("100,1,{:.0f},0,0,0,Impact".format(intensity), muscle_target)
 
     # Break the loop if the duration has passed
     if elapsed_time > duration:

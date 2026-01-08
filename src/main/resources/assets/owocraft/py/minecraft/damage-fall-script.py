@@ -12,7 +12,7 @@ intensity = 100
 start_time = time.time()
 
 # Duration in seconds
-duration = 2.0
+duration = 1.0
 
 while canRun:
     # Calculate elapsed time
@@ -24,7 +24,7 @@ while canRun:
         intensity *= min(max(damage * 0.2, 0.4), 1.0)
 
     # Run the haptic sensation with updated intensity
-    canRun = hapticVestInteraction.runSensation("100,0.1,{:.2f},0,0,0,Impact".format(intensity), "Abdominal_R,Abdominal_L,Lumbar_R,Lumbar_L")
+    canRun = hapticVestInteraction.runSensation("100,1,{:.0f},0,0,0,Impact".format(intensity), "Abdominal_R,Abdominal_L,Lumbar_R,Lumbar_L")
 
     # Break the loop if the duration has passed
     if elapsed_time > duration:
